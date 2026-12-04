@@ -1,17 +1,38 @@
 <!--h1 align="center">Ryann Kim M. Sesgundo</h1>
 <h3 align="center">[MPOP Reverse II]</h3-->
+<!--p align="center">
+ <img src="https://readme-typing-svg.demolab.com?center=true&font=Fira+Code&pause=1000&width=435&lines=Lorem+ipsum+dolor+sit+amet;consectetur+adipiscing+elit;sed+do+eiusmod+tempor+incididunt+ut;labore+et+dolore+magna+aliqua">
+</p-->
 <div align="center">
+
+# Ryann Kim M. Sesgundo
+
+**MPOP Reverse II**
 
 ![](https://gitlyy.vercel.app/api/profile?username=RyannKim327&hide_border=true)
 
 ![](https://gitlyy.vercel.app/api/overview?username=RyannKim327&hide_border=true)
 
 </div>
-<!--p align="center">
- <img src="https://readme-typing-svg.demolab.com?center=true&font=Fira+Code&pause=1000&width=435&lines=Lorem+ipsum+dolor+sit+amet;consectetur+adipiscing+elit;sed+do+eiusmod+tempor+incididunt+ut;labore+et+dolore+magna+aliqua">
-</p-->
+
+> **Motto:** Destiny to win  
+> **Life Verse:** Revelations 3:19 / John 3:19
 
 ---
+
+## Contents
+
+- [Lists, Resources & Tools](#lists-resources--tools)
+- [Projects & Languages](#projects--languages)
+- [Activities](#activities)
+- [Coding Stats](#coding-stats)
+- [Contribution Graphs](#contribution-graphs)
+- [Quotes](#quotes)
+- [Connect With Me](#connect-with-me)
+
+---
+
+## Lists, Resources & Tools
 
 | My Lists                                                                                 | Resources and Tools                                           | Android Tools |
 | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ----- |
@@ -31,7 +52,7 @@
 
 ---
 
-### Some of my Projects with their Languages
+## Projects & Languages
 
 <table valign="top">
 <tr valign="top">
@@ -102,7 +123,7 @@
 
 ---
 
-### Activities
+## Activities
 
 
 |                                                                                                                                      |                                                                                                                                                |
@@ -113,6 +134,8 @@
 | ![](https://gitlyy.vercel.app/api/languages/repos?username=RyannKim327&hide_border=true) | ![](https://gitlyy.vercel.app/api/issues?username=RyannKim327&hide_border=true) |
 
 ---
+
+## Coding Stats
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-721%20hrs%2018%20mins-blue?style=flat)
@@ -225,45 +248,33 @@ Dart                     4 repos             ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 
 ---
 
-### Activity Graph based on Commits
+## Contribution Graphs
+
+### Commit Activity
 
 [![Mr.RySes's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=RyannKim327&bg_color=0a0119&color=18cda9&line=00f583&point=00ff11&area=true&hide_border=true)](https://github.com/RyannKim327/github-readme-activity-graph)
 
----
-
-### Coding activity based on Wakatime
+### Wakatime Activity
 
 [![Mr.RySes's Coding Activity Graph](https://wakatime.com/share/@RyannKim327/da461a2e-36b7-4d3b-929e-b4df74b689a5.svg)](https://wakatime.com/share/@RyannKim327/da461a2e-36b7-4d3b-929e-b4df74b689a5.svg)
 
----
-
-### Github Contribution
+### GitHub Streak
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=RyannKim327&theme=transparent&date_format=j%2Fn%5B%2FY%5D&card_width=750&card_height=190)](https://git.io/streak-stats)
 
----
-
-### Listening to Spotify
-
-![https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31eypmzfwhbfe5obw3v34kentfem&redirect=true](https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31eypmzfwhbfe5obw3v34kentfem&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true)
-
----
-
-### Contribution Calendar Metrics
+### Contribution Calendar
 
 ![Metrics](https://raw.githubusercontent.com/RyannKim327/RyannKim327/main/assets/metrics.plugin.isocalendar.fullyear.svg)
 
 ---
 
-|            |                  |
-| ---------- | ---------------- |
-| Motto      | Destiny to win   |
-| Life Verse | Revelations 3:19 |
-|            | John 3:19        |
+## Listening To
+
+![https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31eypmzfwhbfe5obw3v34kentfem&redirect=true](https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31eypmzfwhbfe5obw3v34kentfem&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true)
 
 ---
 
-### Quotes
+## Quotes
 
 1. r󠅀󠅕󠅟󠅠󠅜󠅕󠄐󠅑󠅢󠅕󠄐󠅝󠅕󠅑󠅞󠅤󠄐󠅤󠅟󠄐󠅞󠅟󠅤󠄐󠅥󠅞󠅔󠅕󠅢󠅣󠅤󠅑󠅞󠅔󠄐󠅟󠅞󠅕󠄐󠅑󠅞󠅟󠅤󠅘󠅕󠅢󠄞
 2. y󠄽󠅩󠄐󠅑󠅓󠅤󠅙󠅟󠅞󠅣󠄐󠅑󠅢󠅕󠄐󠅚󠅥󠅣󠅤󠄐󠅑󠄐󠅠󠅑󠅢󠅤󠄐󠅟󠅖󠄐󠅑󠄐󠅗󠅑󠅝󠅕󠄐󠅧󠅘󠅕󠅢󠅕󠅙󠅞󠄐󠅗󠅑󠅝󠅕󠄐󠅝󠅑󠅣󠅤󠅕󠅢󠄐󠅙󠅣󠄐󠅥󠅞󠅛󠅞󠅟󠅧󠅞󠄞
@@ -284,7 +295,7 @@ Dart                     4 repos             ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 
 ---
 
-### Socials
+## Connect With Me
 
 <table>
   <tr>
