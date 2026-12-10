@@ -113,8 +113,7 @@
 | [![](https://img.shields.io/badge/Front_end_Editor-Java-black?color=b07219&style=flat)](https://github.com/RyannKim327/Front-end-Editor) |                                ![](https://img.shields.io/badge/Not_found_server-PHP_MySQL-black?color=4F5D95&style=flat)                                |
 |   [![](https://img.shields.io/badge/19N0R3_Poetry_App-Java-black?color=b07219&style=flat)](https://github.com/RyannKim327/19N0R3-App)    |            [![](https://img.shields.io/badge/19N0R3_Server_Side-NodeJS-black?color=336633&style=flat)](https://github.com/RyannKim327/Poetry)            |
 |             [![](https://img.shields.io/badge/Vynl-Dart-black?color=03a69f&style=flat)](https://github.com/RyannKim327/Vynl)             |         [![](https://img.shields.io/badge/Portfolio_Backend-Go-black?color=07a2ca&style=flat)](https://github.com/RyannKim327/portfolio-backend)         |
-
-| [![](https://img.shields.io/badge/NES_300-Dart-black?color=03a69f&style=flat)](https://github.com/RyannKim327/nes-300) | [![](https://img.shields.io/badge/Portfolio_Backend-Go-black?color=07a2ca&style=flat)](https://github.com/RyannKim327/portfolio-backend) |
+|          [![](https://img.shields.io/badge/NES_300-Dart-black?color=03a69f&style=flat)](https://github.com/RyannKim327/nes-300)          |         [![](https://img.shields.io/badge/Portfolio_Backend-Go-black?color=07a2ca&style=flat)](https://github.com/RyannKim327/portfolio-backend)         |
 
 </td>
 </tr>
