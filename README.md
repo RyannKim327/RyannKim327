@@ -326,7 +326,6 @@ Go                       5 repos             ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 
 - [![committers.top badge](https://user-badge.committers.top/philippines/RyannKim327.svg)](https://user-badge.committers.top/philippines/RyannKim327)
 - [![wakatime](https://wakatime.com/badge/user/61954829-dd88-47de-8b67-7d673663ea1c.svg)](https://wakatime.com/@61954829-dd88-47de-8b67-7d673663ea1c)
-- [![committers.top badge](https://user-badge.committers.top/philippines_private/RyannKim327.svg)](https://user-badge.committers.top/philippines_private/RyannKim327)
 
 <div align="center">
 
